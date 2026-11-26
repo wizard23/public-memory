@@ -1,3 +1,4 @@
+* https://github.com/intel/intel-one-mono Intel One Mono, an expressive monospaced font family that’s built with clarity, legibility, and the needs of developers in mind.
 * https://iotic.com/averia/ Avería: the average of all the fonts on my computer.
 * https://www.brailleinstitute.org/freefont/ Named after Braille Institute founder, J. Robert Atkinson, the Atkinson Hyperlegible® font focuses on letterform distinction.
 * https://pavlokilko.github.io/KibernetykMono/ Kibernetyk [kʲibɛrˈnɛtɪk] Mono is a geometric monospace inspired by the pioneering spirit of the Ukrainian Cybernetics School.
